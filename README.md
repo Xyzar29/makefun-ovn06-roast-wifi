@@ -1,8 +1,8 @@
 # One Line, No Mercy: Roast Your Wi-Fi
 
 [![make.fun](https://make.fun/badge/u-mfnakmal-one-line-no-mercy-roast-your-wi-fi-ba753ed6.svg)](https://make.fun/c/u-mfnakmal-one-line-no-mercy-roast-your-wi-fi-ba753ed6)
-[![rank](https://make.fun/badge/u-mfnakmal-one-line-no-mercy-roast-your-wi-fi-ba753ed6/xyzar29/makefun-ovn06-roast-wifi/rank.svg)](https://make.fun/c/u-mfnakmal-one-line-no-mercy-roast-your-wi-fi-ba753ed6)
-[![reward](https://make.fun/badge/u-mfnakmal-one-line-no-mercy-roast-your-wi-fi-ba753ed6/xyzar29/makefun-ovn06-roast-wifi/reward.svg)](https://make.fun/c/u-mfnakmal-one-line-no-mercy-roast-your-wi-fi-ba753ed6)
+[![rank](https://make.fun/badge/u-mfnakmal-one-line-no-mercy-roast-your-wi-fi-ba753ed6/Xyzar29/makefun-ovn06-roast-wifi/rank.svg)](https://make.fun/c/u-mfnakmal-one-line-no-mercy-roast-your-wi-fi-ba753ed6)
+[![reward](https://make.fun/badge/u-mfnakmal-one-line-no-mercy-roast-your-wi-fi-ba753ed6/Xyzar29/makefun-ovn06-roast-wifi/reward.svg)](https://make.fun/c/u-mfnakmal-one-line-no-mercy-roast-your-wi-fi-ba753ed6)
 
 A single brutal line roasting my Wi-Fi, written by `main.py` to
 `/output/entry.txt` for the
